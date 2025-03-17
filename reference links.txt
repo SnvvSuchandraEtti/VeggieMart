@@ -1,0 +1,39 @@
+SIMILAR WEBSITES:
+
+https://www.bigbasket.com/
+
+https://www.naturesbasket.co.in/
+
+https://www.swiggy.com/
+
+https://www.zeptonow.com/
+
+https://blinkit.com/
+
+https://www.flipkart.com/grocery-supermart-store?marketplace=GROCERY
+
+
+
+
+
+OTHER LINKS:
+
+Smart India Hackathon official website - https://sih.gov.in/sih2024PS#
+
+
+Flutter documentation - https://docs.flutter.dev/
+
+Flutter packages and plugins - https://pub.dev/ 
+
+Dart documentation - https://dart.dev/tools/dart-doc
+
+Firebase documentation - https://firebase.google.com/docs
+
+GitHub - https://github.com/
+
+Postman - https://www.postman.com/
+
+
+Ministry of Agriculture & Farmers Welfare: https://pib.gov.in/PressReleasePage.aspx?PRID=1884228
+
+Kisan Suvidha ( A smart app for farmers ): https://kisansuvidha.gov.in/
