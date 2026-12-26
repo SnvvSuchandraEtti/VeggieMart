@@ -1,0 +1,10 @@
+{
+  "name": "VeggieMart",
+  "short_name": "VeggieMart",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#F6F8F2",
+  "theme_color": "#1E4D2B",
+  "description": "Farm-to-home fresh produce marketplace and demo mandi board.",
+  "orientation": "portrait-primary"
+}
