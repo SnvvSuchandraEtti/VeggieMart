@@ -26,6 +26,13 @@ Built from the original repository's Smart India Hackathon 2024 / Kisan Suvidha 
 
 ## Tech used
 
+```mermaid
+flowchart LR
+    Shell["4-Tab Produce Shell\n(Market · Bundles · Mandi · Basket)"] --> Store["VeggieStore (Provider)\nWeight Pricing · Bundles · Lots · Orders"]
+    Store --> Prefs[("shared_preferences\n(local persistence)")]
+    Farmer["Farmer Direct Lot Form"] --> Store
+```
+
 - Flutter 3.44+ / Dart 3.12+ (Material 3)
 - `provider` (state management), `shared_preferences` (local storage), `cupertino_icons`
 
