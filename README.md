@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="screenshots/hero-banner.svg" alt="VeggieMart — Farm-to-Home Fresh Produce Marketplace" width="100%" />
+</p>
+
 # VeggieMart — Farm-to-Home Fresh Produce (`VeggieMart`)
 
 **Type:** Flutter app — fresh produce marketplace, curated meal bundles & demo mandi rate board
